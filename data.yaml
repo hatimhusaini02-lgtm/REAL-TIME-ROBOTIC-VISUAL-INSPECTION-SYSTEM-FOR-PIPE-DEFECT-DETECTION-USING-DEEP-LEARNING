@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Deformation', 'Misalignment', 'Obstacle', 'Rupture']
+
+roboflow:
+  workspace: hatim-husaini
+  project: pipe-defect-detection
+  version: 7
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/hatim-husaini/pipe-defect-detection/dataset/7
