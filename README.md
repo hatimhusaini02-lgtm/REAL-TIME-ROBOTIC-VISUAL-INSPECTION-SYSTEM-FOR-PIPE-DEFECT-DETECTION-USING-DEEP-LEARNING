@@ -24,8 +24,8 @@ This repository contains the official source code, deep learning model configura
 ```text
 .
 ├── models/
-│   └── best_yolov11.pt          # Cloud-optimized YOLOv11 weights from Google Colab
-├── fyp_result/                  # Automated local directory for saved defect logs & recordings
-├── main_robot_control.py        # Core orchestration program (Hardware Control, AI, & Flask Server)
-├── requirements.txt             # System dependency manifest
-└── README.md                    # System documentation
+│   └── best_yolov11.pt                  # Cloud-optimized YOLOv11 weights from Google Colab
+├── Train & Test/                        # Automated local directory for tarinning and testing defect logs & recordings
+├── Real-time Robot Inspection.py        # Core orchestration program (Hardware Control, AI, & Flask Server)
+├── data.yaml                            # System dependency manifest
+└── README.md                            # System documentation
